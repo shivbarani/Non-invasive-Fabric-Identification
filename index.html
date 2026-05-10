@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NIR Fabric Identification System</title>
+  <meta name="description" content="Non-Invasive Fabric Identification and Sorting System using NIR spectroscopy. Identify cotton, polyester and wool in under 10 seconds.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav" id="navbar">
+  <a href="#home" class="nav-brand">
+    <div class="icon">N</div>
+    <span>NIR FabricID</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#problem">Problem</a></li>
+    <li><a href="#goals">Goals</a></li>
+    <li><a href="#solution">Solution</a></li>
+    <li><a href="#technology">Technology</a></li>
+    <li><a href="#results">Results</a></li>
+    <li><a href="#team">Team</a></li>
+    <li><a href="#documents">Documents</a></li>
+    <li><a href="#enquiry">Enquiry</a></li>
+  </ul>
+  <div class="nav-actions">
+    <a href="#solution" class="btn-nav">View Project</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-blur blur-1"></div>
+  <div class="hero-blur blur-2"></div>
+  <div class="hero-blur blur-3"></div>
+  <div class="hero-lines"></div>
+
+  <div class="hero-inner">
+    <div class="hero-chip">
+      <span class="blink"></span>
+      NIR Spectroscopy Prototype
+    </div>
+    <h1>
+      Non-Invasive<br>
+      <em>Fabric Identification</em><br>
+      <span style="font-size:.48em;font-weight:400;color:var(--text2);letter-spacing:-.5px">& Sorting System for Textile Recycling</span>
+    </h1>
+    <p class="hero-sub">
+      Identifying Cotton, Polyester and Wool in under 10 seconds.
+      No chemicals. No damage. No lab required.
+      Built for the factory floor.
+    </p>
+    <div class="hero-btns">
+      <a href="#solution" class="btn-main">Explore Solution →</a>
+      <a href="#problem" class="btn-ghost">The Problem</a>
+    </div>
+  </div>
+
+  <div class="hero-stats">
+    <div class="stat-box"><div class="stat-val">&lt;10s</div><div class="stat-lbl">Scan Time</div></div>
+    <div class="stat-box"><div class="stat-val">₹0</div><div class="stat-lbl">Per Test Cost</div></div>
+    <div class="stat-box"><div class="stat-val">18ch</div><div class="stat-lbl">NIR Channels</div></div>
+    <div class="stat-box"><div class="stat-val">3+</div><div class="stat-lbl">Fibre Classes</div></div>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section class="sec-problem" id="problem">
+  <div class="tag">01 — The Problem</div>
+  <h2 class="heading rv">Textile manufacturers lack<br>fast fibre verification.</h2>
+  <p class="subtext rv rv-1">Existing techniques such as burn testing and chemical analysis are slow, destructive, and require skilled labor. There is no fast, affordable, non-destructive method available on the factory floor.</p>
+
+  <div class="prob-cards">
+    <div class="prob-card rv">
+      <div class="prob-ico">⚡</div>
+      <h3>Mislabelled Fabrics</h3>
+      <p>Mislabelled fabrics enter production undetected, causing downstream quality failures, customer returns and damaged supplier relationships.</p>
+    </div>
+    <div class="prob-card rv rv-1">
+      <div class="prob-ico">🧪</div>
+      <h3>Destructive Testing</h3>
+      <p>Burn tests are subjective and destructive. Chemical dissolution (ISO 1833) takes 24–48 hours and requires a dedicated laboratory with trained chemists.</p>
+    </div>
+    <div class="prob-card rv rv-2">
+      <div class="prob-ico">💸</div>
+      <h3>Quality & Financial Loss</h3>
+      <p>Shrinkage, dye inconsistency, and regulatory penalties result in significant financial losses and increased customer complaints.</p>
+    </div>
+    <div class="prob-card rv rv-3">
+      <div class="prob-ico">♻️</div>
+      <h3>Recycling Bottleneck</h3>
+      <p>Textile recycling facilities must sort garments by fibre type before reprocessing. Manual sorting is too slow and error-prone at scale.</p>
+    </div>
+  </div>
+</section>
+
+<!-- GOALS -->
+<section class="sec-goals" id="goals">
+  <div class="tag">02 — Product Goals</div>
+  <h2 class="heading rv">Designed with<br>clear objectives.</h2>
+  <p class="subtext rv rv-1">Every design decision serves a specific industrial need — from zero-damage testing to one-button operation.</p>
+
+  <div class="goal-list">
+    <div class="goal-item rv">
+      <div class="goal-n">01</div>
+      <div><h3>Non-Destructive Testing</h3><p>Identify fibre type without cutting, burning, or using chemicals. The fabric remains completely intact after every scan.</p></div>
+    </div>
+    <div class="goal-item rv rv-1">
+      <div class="goal-n">02</div>
+      <div><h3>Fast Results</h3><p>Deliver accurate classification within a few seconds — fast enough for inline quality checks on the production floor.</p></div>
+    </div>
+    <div class="goal-item rv rv-2">
+      <div class="goal-n">03</div>
+      <div><h3>Ease of Use</h3><p>Operable by any worker using a single button. No technical training, no complex software, no calibration procedures.</p></div>
+    </div>
+    <div class="goal-item rv">
+      <div class="goal-n">04</div>
+      <div><h3>Cost-Effective Solution</h3><p>Affordable for small and medium textile factories. Built entirely from accessible, off-the-shelf components.</p></div>
+    </div>
+    <div class="goal-item rv rv-1">
+      <div class="goal-n">05</div>
+      <div><h3>Portable & Battery-Powered</h3><p>Compact design with LiPo battery. Move freely across the factory floor without cables or fixed stations.</p></div>
+    </div>
+    <div class="goal-item rv rv-2">
+      <div class="goal-n">06</div>
+      <div><h3>Scalability & Data Logging</h3><p>Ability to retrain models for new fibre types. Every scan is logged to SD card with timestamp for quality control and auditing.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUTION -->
+<section class="sec-solution" id="solution">
+  <div class="tag">03 — Our Solution</div>
+  <div class="sol-grid">
+    <div>
+      <h2 class="heading rv">One button.<br>Ten seconds.<br>Any operator.</h2>
+      <p class="subtext rv rv-1">A compact NIR-based scanning device integrated with embedded machine learning that identifies fibre type instantly.</p>
+      <div class="steps">
+        <div class="s-step rv">
+          <div class="s-dot">1</div>
+          <div><h3>NIR Light Projection</h3><p>NIR light (410–940 nm) is projected onto the fabric surface using the sensor's built-in LEDs.</p></div>
+        </div>
+        <div class="s-step rv">
+          <div class="s-dot">2</div>
+          <div><h3>Spectral Capture</h3><p>The AS7265x sensor captures reflected light across 18 spectral channels, creating a unique fingerprint.</p></div>
+        </div>
+        <div class="s-step rv">
+          <div class="s-dot">3</div>
+          <div><h3>ML Classification</h3><p>ESP32 runs a trained machine learning model that analyses all 18 channels simultaneously.</p></div>
+        </div>
+        <div class="s-step rv">
+          <div class="s-dot">4</div>
+          <div><h3>Instant Result</h3><p>Fibre type displayed on OLED — Cotton, Polyester, Wool or Others. LED indicator confirms visually.</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="viz-box rv">
+      <div class="viz-top">
+        <div class="viz-lbl">18-Channel NIR Fingerprint</div>
+        <div class="tabs">
+          <button class="tab on" data-f="cotton">Cotton</button>
+          <button class="tab" data-f="polyester">Polyester</button>
+          <button class="tab" data-f="wool">Wool</button>
+        </div>
+      </div>
+      <div class="bars" id="chart"></div>
+      <div class="viz-ft"><span>410nm</span><span>← Wavelength →</span><span>940nm</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- TECHNOLOGY -->
+<section class="sec-tech" id="technology">
+  <div class="tag">04 — Technology</div>
+  <h2 class="heading rv">Built on NIR<br>spectroscopy & ML.</h2>
+  <p class="subtext rv rv-1">Near-infrared light reveals the structural fingerprint of every fibre. Machine learning extracts patterns no human could see.</p>
+
+  <div class="tech-cards">
+    <div class="t-card span rv">
+      <div class="t-ico">〰</div>
+      <h3>How NIR Spectroscopy Works</h3>
+      <p>Near-Infrared light is directed onto the fabric surface. Different fibre types reflect light differently based on their physical structure. Cotton's flat twisted ribbons scatter light diffusely. Polyester's smooth cylinders reflect sharply. Wool's overlapping scaly cuticles trap and scatter light irregularly. The AS7265x captures these differences across 18 spectral channels from 410nm to 940nm.</p>
+      <div class="t-tag">18 Channels · 410–940nm</div>
+    </div>
+    <div class="t-card rv">
+      <div class="t-ico">⬡</div>
+      <h3>AS7265x Sensor</h3>
+      <p>18-channel spectral sensor with built-in LED illumination. Covers 410–940nm across three integrated detector dies. No external light source needed.</p>
+      <div class="t-tag">I2C · 3.3V · Onboard LEDs</div>
+    </div>
+    <div class="t-card rv rv-1">
+      <div class="t-ico">🧠</div>
+      <h3>Machine Learning Model</h3>
+      <p>Neural network trained on certified fabric spectral data. Deployed as TFLite Micro on ESP32. Inference in under 200ms detecting subtle multi-channel patterns.</p>
+      <div class="t-tag">TFLite Micro · &lt;200ms Inference</div>
+    </div>
+    <div class="t-card rv">
+      <div class="t-ico">📡</div>
+      <h3>ESP32 Processing</h3>
+      <p>Xtensa LX6 dual core at 240MHz runs the full inference pipeline. Built-in WiFi for wireless data upload. SD card logs every scan with timestamp.</p>
+      <div class="t-tag">240MHz · WiFi · SD Logging</div>
+    </div>
+    <div class="t-card rv rv-1">
+      <div class="t-ico">⚙</div>
+      <h3>Why White Fabric Only</h3>
+      <p>The AS7265x covers the visible spectrum (410–700nm). Training on coloured fabrics teaches dye colour — not fibre structure. All training samples must be white or undyed.</p>
+      <div class="t-tag">Critical Requirement</div>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTS -->
+<section class="sec-results" id="results">
+  <div class="tag">05 — Results</div>
+  <h2 class="heading rv">Tested. Validated.<br>Honestly documented.</h2>
+  <p class="subtext rv rv-1">All testing conducted on white certified fabric samples — ensuring the model learns fibre structure, not dye colour.</p>
+
+  <div class="res-cards">
+    <div class="res-card rv">
+      <div class="res-name">Cotton</div>
+      <div class="res-ring">
+        <div class="res-status">✓</div>
+        <div class="res-tag">Identified</div>
+      </div>
+      <div class="res-info">White 100% Cotton · 35 samples</div>
+    </div>
+    <div class="res-card rv rv-1">
+      <div class="res-name">Polyester</div>
+      <div class="res-ring">
+        <div class="res-status">✓</div>
+        <div class="res-tag">Identified</div>
+      </div>
+      <div class="res-info">White 100% Polyester · 35 samples</div>
+    </div>
+    <div class="res-card rv rv-2">
+      <div class="res-name">Wool</div>
+      <div class="res-ring">
+        <div class="res-status">✓</div>
+        <div class="res-tag">Identified</div>
+      </div>
+      <div class="res-info">White 100% Wool · 35 samples</div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="sec-team" id="team">
+  <div class="tag">06 — The Team</div>
+  <h2 class="heading rv">Our Team.</h2>
+  <p class="subtext rv rv-1">Building real solutions to real problems in the textile industry.</p>
+
+  <div class="team-cards">
+    <div class="t-member rv">
+      <div class="t-avatar">K</div>
+      <h3>Kanishkar S</h3>
+      <div class="role">Project Lead</div>
+      <p class="bio">System architecture and business case development. Identified the problem through customer discovery with textile stakeholders.</p>
+    </div>
+    <div class="t-member rv rv-1">
+      <div class="t-avatar">S</div>
+      <h3>Shivbarani SS</h3>
+      <div class="role">Core Member</div>
+      <p class="bio">Research and development of spectral analysis pipeline and data collection methodology.</p>
+    </div>
+    <div class="t-member rv rv-2">
+      <div class="t-avatar">Y</div>
+      <h3>Yogesh Prasana KS</h3>
+      <div class="role">Core Member</div>
+      <p class="bio">Hardware integration, circuit design and prototype assembly for the scanning device.</p>
+    </div>
+    <div class="t-member rv">
+      <div class="t-avatar">V</div>
+      <h3>Vishnuchandar</h3>
+      <div class="role">Core Member</div>
+      <p class="bio">Firmware development, ESP32 programming and sensor calibration procedures.</p>
+    </div>
+    <div class="t-member rv rv-1">
+      <div class="t-avatar">B</div>
+      <h3>Bhuvana Priya</h3>
+      <div class="role">Core Member</div>
+      <p class="bio">ML model training, dataset preparation and classification accuracy validation.</p>
+    </div>
+    <div class="t-member rv rv-2">
+      <div class="t-avatar">I</div>
+      <h3>Indhuja</h3>
+      <div class="role">Core Member</div>
+      <p class="bio">Documentation, testing protocols and quality assurance of prototype outputs.</p>
+    </div>
+  </div>
+</section>
+
+<!-- DOCUMENTS -->
+<section class="sec-documents" id="documents">
+  <div class="tag">07 — Documents</div>
+  <h2 class="heading rv">Project<br>Documentation.</h2>
+  <p class="subtext rv rv-1">Access all project documents, reports, and deliverables in one place.</p>
+
+  <div class="doc-cards">
+    <a href="https://docs.google.com/document/d/1uFn8YMpPJErN84i9q6SgXWnnzSlhHQVd5G5SMpisdfA/edit?usp=sharing" target="_blank" rel="noopener noreferrer" class="doc-card rv" id="doc-sow">
+      <div class="doc-icon">📄</div>
+      <div class="doc-body">
+        <h3>Statement of Work (SOW)</h3>
+        <p>Defines the project scope, objectives, deliverables, timelines and responsibilities for the NIR Fabric Identification System.</p>
+      </div>
+      <div class="doc-arrow">↗</div>
+    </a>
+    <a href="https://docs.google.com/document/d/1H1X5rrx1paCA2VFX6nUT-2hHHKlyTo58J9gE4RcZSVc/edit?usp=sharing" target="_blank" rel="noopener noreferrer" class="doc-card rv rv-1" id="doc-srd">
+      <div class="doc-icon">📋</div>
+      <div class="doc-body">
+        <h3>Software Requirements Document (SRD)</h3>
+        <p>Details the functional and non-functional requirements, system constraints and specifications for the NIR Fabric Identification System.</p>
+      </div>
+      <div class="doc-arrow">↗</div>
+    </a>
+  </div>
+</section>
+
+<!-- ENQUIRY -->
+<section class="sec-enquiry" id="enquiry">
+  <div class="tag">08 — Enquiry</div>
+  <h2 class="heading rv">Get in<br>Touch.</h2>
+  <p class="subtext rv rv-1">Interested in our NIR Fabric Identification System? Fill out the form below and we'll get back to you.</p>
+
+  <div class="enquiry-container rv rv-2">
+    <form class="enquiry-form" id="enquiryForm" onsubmit="return handleEnquiry(event)">
+      <div class="form-group">
+        <label for="enquiry-name">Full Name</label>
+        <input type="text" id="enquiry-name" name="name" placeholder="Enter your full name" required>
+      </div>
+      <div class="form-group">
+        <label for="enquiry-email">Email Address</label>
+        <input type="email" id="enquiry-email" name="email" placeholder="you@company.com" required>
+      </div>
+      <div class="form-group">
+        <label for="enquiry-company">Company Name</label>
+        <input type="text" id="enquiry-company" name="company" placeholder="Your company or organisation" required>
+      </div>
+      <div class="form-group">
+        <label for="enquiry-message">Message <span class="optional">(optional)</span></label>
+        <textarea id="enquiry-message" name="message" rows="4" placeholder="Tell us about your requirements..."></textarea>
+      </div>
+      <button type="submit" class="btn-submit" id="enquirySubmitBtn">Send Enquiry →</button>
+    </form>
+    <div class="enquiry-info">
+      <div class="info-card">
+        <div class="info-ico">📧</div>
+        <h3>Email Us</h3>
+        <p>Drop us an email and we'll respond within 24 hours.</p>
+      </div>
+      <div class="info-card">
+        <div class="info-ico">🏭</div>
+        <h3>For Manufacturers</h3>
+        <p>We offer pilot programmes for textile factories looking to integrate NIR-based quality control.</p>
+      </div>
+      <div class="info-card">
+        <div class="info-ico">🤝</div>
+        <h3>Partnerships</h3>
+        <p>Open to collaboration with research institutions and recycling facilities.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="ft-grid">
+    <div>
+      <div class="ft-name">NIR <span>FabricID</span></div>
+      <p class="ft-desc">Non-Invasive Fabric Identification and Sorting System for Textile Recycling. Academic prototype — 2026.</p>
+    </div>
+    <div class="ft-col">
+      <h4>Project</h4>
+      <ul>
+        <li><a href="#problem">The Problem</a></li>
+        <li><a href="#goals">Our Goals</a></li>
+        <li><a href="#solution">Solution</a></li>
+        <li><a href="#technology">Technology</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Team</h4>
+      <ul>
+        <li><a href="#team">Kanishkar S</a></li>
+        <li><a href="#team">Shivbarani SS</a></li>
+        <li><a href="#team">Yogesh Prasana KS</a></li>
+        <li><a href="#team">Vishnuchandar</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Documents</h4>
+      <ul>
+        <li><a href="https://docs.google.com/document/d/1uFn8YMpPJErN84i9q6SgXWnnzSlhHQVd5G5SMpisdfA/edit?usp=sharing" target="_blank" rel="noopener noreferrer">SOW</a></li>
+        <li><a href="https://docs.google.com/document/d/1H1X5rrx1paCA2VFX6nUT-2hHHKlyTo58J9gE4RcZSVc/edit?usp=sharing" target="_blank" rel="noopener noreferrer">SRD</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="ft-bottom">
+    <div>© 2026 NIR FabricID — Academic Prototype</div>
+    <div style="max-width:380px;text-align:right">NIR spectroscopy used as screening tool — not a replacement for ISO 1833 testing.</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
